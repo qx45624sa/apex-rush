@@ -34,7 +34,7 @@ Single self-contained file — no network requests, works fully offline.
 
 - `game/index.html` — the whole game (HTML + CSS + JS, ~31 KB)
 - `screenshots/` — 4 real renders from headless-Chrome play-tests:
-  1-menu.png, 2-start-race.png, 3-full-speed.png, 4-finish.png
+  1-menu.jpg, 2-start-race.jpg, 3-full-speed.jpg, 4-finish.jpg
 
 ## Verification (2026-12-03, headless Chromium + Playwright)
 
